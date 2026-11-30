@@ -1,0 +1,33 @@
+Student Grade Management System
+
+About the Project
+
+This is a beginner Python project designed to manage student information and grades.
+
+Features
+
+- Register multiple students
+- Store first name and last name
+- Enter three scores for each student
+- Calculate the average score
+- Check whether a student passed or failed
+- Display a student report
+
+Concepts Used
+
+- Variables
+- Input and Output
+- Lists
+- Dictionaries
+- While Loops
+- For Loops
+- If / Else Statements
+- Built-in Functions: "sum()" and "len()"
+
+Language
+
+Python
+
+Author
+
+Zahra
